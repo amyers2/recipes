@@ -35,26 +35,6 @@ Prep Time: 5 minutes | Cook Time: 20 minutes | Makes 6 servings
 3. Bake uncovered 20 minutes or until bread crumbs are golden and broccoli is tender.
 
 ---
-## One-Dish Meal
-
-Makes 4 servings
-
-**Ingredients**
-- 2 bags SUCCESS® Rice
-- Vegetable cooking spray
-- 1 cup cubed cooked turkey-ham*
-- 1 cup (4 ounces) shredded low-fat Cheddar cheese
-- 1 cup peas
-
-*Or, use cooked turkey, ham or turkey franks.
-
-**Directions**
-1. Prepare rice according to package directions.
-2. Spray 1-quart microwave-safe dish with cooking spray; set aside. Place rice in medium bowl. Add turkey-ham, cheese and peas; mix lightly. Spoon into prepared dish; smooth into even layer with spoon. Microwave on HIGH 1 minute; stir. Microwave 30 seconds or until thoroughly heated.
-
-**Conventional Directions:** Assemble casserole as directed. Spoon into ovenproof 1-quart baking dish sprayed with vegetable cooking spray. Bake at 350°F until thoroughly heated, about 15 to 20 minutes.
-
----
 ## S'more Snack Treats
 
 Prep and Cook Time: 15 minutes | Chill Time: 20 minutes | Makes 12 s'mores
@@ -127,22 +107,3 @@ _Pat Hertel_
 **Directions**
 
 Beat egg and combine with salt, pepper, onion flakes, bread crumbs, ground beef and sausage. Add ½ cup of tomato sauce and Worcestershire sauce. Mix well. Shape into 2 loaves. Bake at 400° for 45 to 60 min. Drain grease from pan and pour remaining tomato sauce over loaves. Bake 5 min. longer. Sprinkle parsley flakes on top.
-
----
-## Easy Spinach Lasagna
-
-_Susan Porter_
-
-**Ingredients**
-- 1 lb. ricotta cheese
-- 1-½ c. shredded mozzarella cheese
-- 1 egg
-- 1 tsp. salt
-- 1 pkg. frozen chopped spinach, thawed & drained
-- ¾ tsp. oregano
-- 1 large jar spaghetti sauce
-- 8 oz. lasagna noodles, cooked
-
-**Directions**
-
-Mix cheese, egg, spinach, salt, a dash of pepper, and oregano. _(The rest of the directions are cut off in the photo.)_
