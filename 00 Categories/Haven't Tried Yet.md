@@ -5,6 +5,7 @@
 
 - [Bacon Cheeseburger Bombs](/10%20Food/Bacon%20Cheeseburger%20Bombs.md)
 - [Cheesy Taco Cream Cheese Pasta](/10%20Food/Cheesy%20Taco%20Cream%20Cheese%20Pasta.md)
+- [Chicken Broccoli Cottage Cheese Bake](/10%20Food/Chicken%20Broccoli%20Cottage%20Cheese%20Bake.md)
 - [Recipe Collection from Tammy's Cookbook](/10%20Food/Recipe%20Collection%20from%20Tammy's%20Cookbook.md)
 
 ## Links
