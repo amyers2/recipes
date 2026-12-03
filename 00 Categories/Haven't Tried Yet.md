@@ -33,12 +33,14 @@
 <!---->
 - Dinner
 	- [Cacio e Pepe (Kelly Clarkson Show)](https://www.today.com/recipes/cacio-pepe-recipe-t251620)
+	- [Chicken Broccoli Ziti - The Almond Eater](https://thealmondeater.com/chicken-broccoli-ziti/#wprm-recipe-container-103606)
 	- [Chicken Fettuccine Alfredo](https://healthyfitnessmeals.com/chicken-fettuccine-alfredo/#recipe)
 	- [Garlic Cheddar Chicken Strips](https://www.theidearoom.net/garlic-cheddar-chicken-strips)
 	- [Slow Cooker Chicken Gnocchi Soup](https://partypinching.com/slow-cooker-chicken-gnocchi-soup/)
 
 <!---->
 - Sides
+	- [Baked Apples](https://happyhealthymama.com/simple-baked-apples.html#tasty-recipes-14434-jump-target)
 	- [Flourless Apple Bread - no added sugar](https://thebakermama.com/recipes/healthy-flourless-fresh-apple-bread/)
 	- [Garlic Parmesan Monkey Bread](https://partypinching.com/garlic-parmesan-monkey-bread/)
 	- [Taco Bell's Cheesy Fiesta Potato](https://copykat.com/taco-bell-cheesy-fiesta-potatoes)
