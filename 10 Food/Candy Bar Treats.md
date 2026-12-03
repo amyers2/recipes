@@ -6,6 +6,8 @@ _Two recipes: Candy Bar Rice Krispie Treats (with two variations) and Homemade B
 
 _Gooey, no-bake Rice Krispie treats loaded with your favorite candy bar. Choose the peanut-y Butterfinger version or the caramel, nougat and chocolate Milky Way version._
 
+<img src="/90%20Images/Butterfinger%20Rice%20Krispie%20Treat.jpg" height="400" /> &emsp;  <img src="/90%20Images/Milky%20Way%20Rice%20Krispie%20Treats.jpeg" width="300" /> 
+
 _(Photos: Butterfinger version; Milky Way version)_
 
 ### At a Glance
@@ -87,7 +89,7 @@ Recipe adapted from Mars Bars Squares in the Company's Coming Most Loved Treats 
 
 _An easy 3-ingredient recipe that's nostalgic and delicious._
 
-_(Photo: Homemade Butterfingers)_
+<img src="/90%20Images/Homemade%20Butterfingers.jpeg" height="400" />
 
 |PREP|COOK|COOLING|TOTAL|
 |---|---|---|---|
