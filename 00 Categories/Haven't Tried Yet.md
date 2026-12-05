@@ -4,6 +4,7 @@
 ## Recipes
 
 - [Bacon Cheeseburger Bombs](/10%20Food/Bacon%20Cheeseburger%20Bombs.md)
+- [Candy Bar Treats](/10%20Food/Candy%20Bar%20Treats.md)
 - [Cheesy Taco Cream Cheese Pasta](/10%20Food/Cheesy%20Taco%20Cream%20Cheese%20Pasta.md)
 - [Chicken Broccoli Cottage Cheese Bake](/10%20Food/Chicken%20Broccoli%20Cottage%20Cheese%20Bake.md)
 - [Recipe Collection from Tammy's Cookbook](/10%20Food/Recipe%20Collection%20from%20Tammy's%20Cookbook.md)
@@ -20,6 +21,7 @@
 		- [Apple Fritter Bites](https://delectablerecipe.com/apple-fritter-bites/)
 		- [Baked Apples #1](https://www.allrecipes.com/recipe/255931/baked-cinnamon-apples/)
 		- [Baked Apples #2 - no added sugar](https://happyhealthymama.com/simple-baked-apples.html)
+		- [Baked Apples #3](https://happyhealthymama.com/simple-baked-apples.html#tasty-recipes-14434-jump-target)
 	- Banana
 		- [Banana Bread Cookies](https://recipestasteful.com/the-best-banana-bread-cookies-6-ingredients/)
 	- Brownies
@@ -40,7 +42,6 @@
 
 <!---->
 - Sides
-	- [Baked Apples](https://happyhealthymama.com/simple-baked-apples.html#tasty-recipes-14434-jump-target)
 	- [Flourless Apple Bread - no added sugar](https://thebakermama.com/recipes/healthy-flourless-fresh-apple-bread/)
 	- [Garlic Parmesan Monkey Bread](https://partypinching.com/garlic-parmesan-monkey-bread/)
 	- [Taco Bell's Cheesy Fiesta Potato](https://copykat.com/taco-bell-cheesy-fiesta-potatoes)
